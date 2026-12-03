@@ -52,6 +52,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [0202-happy-number](https://github.com/24A31A05IR/Code_Vault/tree/master/0202-happy-number) |
 | [2409-count-days-spent-together](https://github.com/24A31A05IR/Code_Vault/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/24A31A05IR/Code_Vault/tree/master/3360-stone-removal-game) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/24A31A05IR/Code_Vault/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/24A31A05IR/Code_Vault/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
 |  |
@@ -90,6 +91,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [3427-sum-of-variable-length-subarrays](https://github.com/24A31A05IR/Code_Vault/tree/master/3427-sum-of-variable-length-subarrays) |
 | [3452-sum-of-good-numbers](https://github.com/24A31A05IR/Code_Vault/tree/master/3452-sum-of-good-numbers) |
 | [3502-minimum-cost-to-reach-every-position](https://github.com/24A31A05IR/Code_Vault/tree/master/3502-minimum-cost-to-reach-every-position) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/24A31A05IR/Code_Vault/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/24A31A05IR/Code_Vault/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/24A31A05IR/Code_Vault/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/24A31A05IR/Code_Vault/tree/master/4056-number-of-intersecting-interval-pairs-i) |
