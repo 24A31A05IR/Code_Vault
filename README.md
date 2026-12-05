@@ -74,6 +74,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/24A31A05IR/Code_Vault/tree/master/0001-two-sum) |
 | [0605-can-place-flowers](https://github.com/24A31A05IR/Code_Vault/tree/master/0605-can-place-flowers) |
 | [0888-fair-candy-swap](https://github.com/24A31A05IR/Code_Vault/tree/master/0888-fair-candy-swap) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/24A31A05IR/Code_Vault/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -115,6 +116,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/24A31A05IR/Code_Vault/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/24A31A05IR/Code_Vault/tree/master/0202-happy-number) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/24A31A05IR/Code_Vault/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0888-fair-candy-swap](https://github.com/24A31A05IR/Code_Vault/tree/master/0888-fair-candy-swap) |
