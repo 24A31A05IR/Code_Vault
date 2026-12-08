@@ -87,6 +87,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [2053-kth-distinct-string-in-an-array](https://github.com/24A31A05IR/Code_Vault/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/24A31A05IR/Code_Vault/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/24A31A05IR/Code_Vault/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/24A31A05IR/Code_Vault/tree/master/2256-minimum-average-difference) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/24A31A05IR/Code_Vault/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2562-find-the-array-concatenation-value](https://github.com/24A31A05IR/Code_Vault/tree/master/2562-find-the-array-concatenation-value) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/24A31A05IR/Code_Vault/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -211,6 +212,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 ## Prefix Sum
 |  |
 | ------- |
+| [2256-minimum-average-difference](https://github.com/24A31A05IR/Code_Vault/tree/master/2256-minimum-average-difference) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/24A31A05IR/Code_Vault/tree/master/3427-sum-of-variable-length-subarrays) |
 ## Monotonic Stack
 |  |
