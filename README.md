@@ -66,6 +66,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [2062-count-vowel-substrings-of-a-string](https://github.com/24A31A05IR/Code_Vault/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/24A31A05IR/Code_Vault/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/24A31A05IR/Code_Vault/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/24A31A05IR/Code_Vault/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/24A31A05IR/Code_Vault/tree/master/2194-cells-in-a-range-on-an-excel-sheet) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/24A31A05IR/Code_Vault/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/24A31A05IR/Code_Vault/tree/master/2375-construct-smallest-number-from-di-string) |
@@ -87,6 +88,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [2053-kth-distinct-string-in-an-array](https://github.com/24A31A05IR/Code_Vault/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/24A31A05IR/Code_Vault/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/24A31A05IR/Code_Vault/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/24A31A05IR/Code_Vault/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2256-minimum-average-difference](https://github.com/24A31A05IR/Code_Vault/tree/master/2256-minimum-average-difference) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/24A31A05IR/Code_Vault/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2562-find-the-array-concatenation-value](https://github.com/24A31A05IR/Code_Vault/tree/master/2562-find-the-array-concatenation-value) |
@@ -218,4 +220,8 @@ Keep solving. Learn from mistakes. Improve with every problem.
 |  |
 | ------- |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/24A31A05IR/Code_Vault/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+## String Matching
+|  |
+| ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/24A31A05IR/Code_Vault/tree/master/2185-counting-words-with-a-given-prefix) |
 <!---LeetCode Topics End-->
