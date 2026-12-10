@@ -90,6 +90,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [2089-find-target-indices-after-sorting-array](https://github.com/24A31A05IR/Code_Vault/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/24A31A05IR/Code_Vault/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2256-minimum-average-difference](https://github.com/24A31A05IR/Code_Vault/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/24A31A05IR/Code_Vault/tree/master/2295-replace-elements-in-an-array) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/24A31A05IR/Code_Vault/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2562-find-the-array-concatenation-value](https://github.com/24A31A05IR/Code_Vault/tree/master/2562-find-the-array-concatenation-value) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/24A31A05IR/Code_Vault/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -129,6 +130,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [2053-kth-distinct-string-in-an-array](https://github.com/24A31A05IR/Code_Vault/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/24A31A05IR/Code_Vault/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/24A31A05IR/Code_Vault/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2295-replace-elements-in-an-array](https://github.com/24A31A05IR/Code_Vault/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/24A31A05IR/Code_Vault/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Counting
 |  |
@@ -161,6 +163,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/24A31A05IR/Code_Vault/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/24A31A05IR/Code_Vault/tree/master/2295-replace-elements-in-an-array) |
 | [2562-find-the-array-concatenation-value](https://github.com/24A31A05IR/Code_Vault/tree/master/2562-find-the-array-concatenation-value) |
 | [3360-stone-removal-game](https://github.com/24A31A05IR/Code_Vault/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/24A31A05IR/Code_Vault/tree/master/3561-resulting-string-after-adjacent-removals) |
