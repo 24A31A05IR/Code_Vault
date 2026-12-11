@@ -59,6 +59,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | ------- |
 | [0168-excel-sheet-column-title](https://github.com/24A31A05IR/Code_Vault/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/24A31A05IR/Code_Vault/tree/master/0171-excel-sheet-column-number) |
+| [0804-unique-morse-code-words](https://github.com/24A31A05IR/Code_Vault/tree/master/0804-unique-morse-code-words) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/24A31A05IR/Code_Vault/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/24A31A05IR/Code_Vault/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1869-longer-contiguous-segments-of-ones-than-zeros](https://github.com/24A31A05IR/Code_Vault/tree/master/1869-longer-contiguous-segments-of-ones-than-zeros) |
@@ -78,6 +79,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | ------- |
 | [0001-two-sum](https://github.com/24A31A05IR/Code_Vault/tree/master/0001-two-sum) |
 | [0605-can-place-flowers](https://github.com/24A31A05IR/Code_Vault/tree/master/0605-can-place-flowers) |
+| [0804-unique-morse-code-words](https://github.com/24A31A05IR/Code_Vault/tree/master/0804-unique-morse-code-words) |
 | [0888-fair-candy-swap](https://github.com/24A31A05IR/Code_Vault/tree/master/0888-fair-candy-swap) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/24A31A05IR/Code_Vault/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/24A31A05IR/Code_Vault/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -124,6 +126,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | ------- |
 | [0001-two-sum](https://github.com/24A31A05IR/Code_Vault/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/24A31A05IR/Code_Vault/tree/master/0202-happy-number) |
+| [0804-unique-morse-code-words](https://github.com/24A31A05IR/Code_Vault/tree/master/0804-unique-morse-code-words) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/24A31A05IR/Code_Vault/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0888-fair-candy-swap](https://github.com/24A31A05IR/Code_Vault/tree/master/0888-fair-candy-swap) |
 | [2032-two-out-of-three](https://github.com/24A31A05IR/Code_Vault/tree/master/2032-two-out-of-three) |
