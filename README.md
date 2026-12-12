@@ -104,6 +104,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/24A31A05IR/Code_Vault/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/24A31A05IR/Code_Vault/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/24A31A05IR/Code_Vault/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3912-valid-elements-in-an-array](https://github.com/24A31A05IR/Code_Vault/tree/master/3912-valid-elements-in-an-array) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/24A31A05IR/Code_Vault/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Greedy
 |  |
