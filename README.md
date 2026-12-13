@@ -96,6 +96,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [2373-largest-local-values-in-a-matrix](https://github.com/24A31A05IR/Code_Vault/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2562-find-the-array-concatenation-value](https://github.com/24A31A05IR/Code_Vault/tree/master/2562-find-the-array-concatenation-value) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/24A31A05IR/Code_Vault/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [2951-find-the-peaks](https://github.com/24A31A05IR/Code_Vault/tree/master/2951-find-the-peaks) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/24A31A05IR/Code_Vault/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/24A31A05IR/Code_Vault/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/24A31A05IR/Code_Vault/tree/master/3427-sum-of-variable-length-subarrays) |
@@ -175,6 +176,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 |  |
 | ------- |
 | [1534-count-good-triplets](https://github.com/24A31A05IR/Code_Vault/tree/master/1534-count-good-triplets) |
+| [2951-find-the-peaks](https://github.com/24A31A05IR/Code_Vault/tree/master/2951-find-the-peaks) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/24A31A05IR/Code_Vault/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Backtracking
 |  |
