@@ -78,6 +78,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/24A31A05IR/Code_Vault/tree/master/0001-two-sum) |
+| [0525-contiguous-array](https://github.com/24A31A05IR/Code_Vault/tree/master/0525-contiguous-array) |
 | [0605-can-place-flowers](https://github.com/24A31A05IR/Code_Vault/tree/master/0605-can-place-flowers) |
 | [0804-unique-morse-code-words](https://github.com/24A31A05IR/Code_Vault/tree/master/0804-unique-morse-code-words) |
 | [0888-fair-candy-swap](https://github.com/24A31A05IR/Code_Vault/tree/master/0888-fair-candy-swap) |
@@ -128,6 +129,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | ------- |
 | [0001-two-sum](https://github.com/24A31A05IR/Code_Vault/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/24A31A05IR/Code_Vault/tree/master/0202-happy-number) |
+| [0525-contiguous-array](https://github.com/24A31A05IR/Code_Vault/tree/master/0525-contiguous-array) |
 | [0804-unique-morse-code-words](https://github.com/24A31A05IR/Code_Vault/tree/master/0804-unique-morse-code-words) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/24A31A05IR/Code_Vault/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0888-fair-candy-swap](https://github.com/24A31A05IR/Code_Vault/tree/master/0888-fair-candy-swap) |
@@ -223,6 +225,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 ## Prefix Sum
 |  |
 | ------- |
+| [0525-contiguous-array](https://github.com/24A31A05IR/Code_Vault/tree/master/0525-contiguous-array) |
 | [2256-minimum-average-difference](https://github.com/24A31A05IR/Code_Vault/tree/master/2256-minimum-average-difference) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/24A31A05IR/Code_Vault/tree/master/3427-sum-of-variable-length-subarrays) |
 ## Monotonic Stack
