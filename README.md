@@ -73,6 +73,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [2375-construct-smallest-number-from-di-string](https://github.com/24A31A05IR/Code_Vault/tree/master/2375-construct-smallest-number-from-di-string) |
 | [2409-count-days-spent-together](https://github.com/24A31A05IR/Code_Vault/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/24A31A05IR/Code_Vault/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3248-snake-in-matrix](https://github.com/24A31A05IR/Code_Vault/tree/master/3248-snake-in-matrix) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/24A31A05IR/Code_Vault/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Array
 |  |
@@ -100,6 +101,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/24A31A05IR/Code_Vault/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2951-find-the-peaks](https://github.com/24A31A05IR/Code_Vault/tree/master/2951-find-the-peaks) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/24A31A05IR/Code_Vault/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3248-snake-in-matrix](https://github.com/24A31A05IR/Code_Vault/tree/master/3248-snake-in-matrix) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/24A31A05IR/Code_Vault/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/24A31A05IR/Code_Vault/tree/master/3427-sum-of-variable-length-subarrays) |
 | [3452-sum-of-good-numbers](https://github.com/24A31A05IR/Code_Vault/tree/master/3452-sum-of-good-numbers) |
@@ -173,6 +175,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [2243-calculate-digit-sum-of-a-string](https://github.com/24A31A05IR/Code_Vault/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/24A31A05IR/Code_Vault/tree/master/2295-replace-elements-in-an-array) |
 | [2562-find-the-array-concatenation-value](https://github.com/24A31A05IR/Code_Vault/tree/master/2562-find-the-array-concatenation-value) |
+| [3248-snake-in-matrix](https://github.com/24A31A05IR/Code_Vault/tree/master/3248-snake-in-matrix) |
 | [3360-stone-removal-game](https://github.com/24A31A05IR/Code_Vault/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/24A31A05IR/Code_Vault/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Enumeration
