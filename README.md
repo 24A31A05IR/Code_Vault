@@ -57,6 +57,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/24A31A05IR/Code_Vault/tree/master/0014-longest-common-prefix) |
 | [0168-excel-sheet-column-title](https://github.com/24A31A05IR/Code_Vault/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/24A31A05IR/Code_Vault/tree/master/0171-excel-sheet-column-number) |
 | [0804-unique-morse-code-words](https://github.com/24A31A05IR/Code_Vault/tree/master/0804-unique-morse-code-words) |
@@ -79,6 +80,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/24A31A05IR/Code_Vault/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/24A31A05IR/Code_Vault/tree/master/0014-longest-common-prefix) |
 | [0525-contiguous-array](https://github.com/24A31A05IR/Code_Vault/tree/master/0525-contiguous-array) |
 | [0605-can-place-flowers](https://github.com/24A31A05IR/Code_Vault/tree/master/0605-can-place-flowers) |
 | [0804-unique-morse-code-words](https://github.com/24A31A05IR/Code_Vault/tree/master/0804-unique-morse-code-words) |
@@ -240,4 +242,8 @@ Keep solving. Learn from mistakes. Improve with every problem.
 |  |
 | ------- |
 | [2185-counting-words-with-a-given-prefix](https://github.com/24A31A05IR/Code_Vault/tree/master/2185-counting-words-with-a-given-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/24A31A05IR/Code_Vault/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
