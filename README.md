@@ -64,6 +64,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [0884-uncommon-words-from-two-sentences](https://github.com/24A31A05IR/Code_Vault/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/24A31A05IR/Code_Vault/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1869-longer-contiguous-segments-of-ones-than-zeros](https://github.com/24A31A05IR/Code_Vault/tree/master/1869-longer-contiguous-segments-of-ones-than-zeros) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/24A31A05IR/Code_Vault/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/24A31A05IR/Code_Vault/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/24A31A05IR/Code_Vault/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/24A31A05IR/Code_Vault/tree/master/2085-count-common-words-with-one-occurrence) |
@@ -90,6 +91,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/24A31A05IR/Code_Vault/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1534-count-good-triplets](https://github.com/24A31A05IR/Code_Vault/tree/master/1534-count-good-triplets) |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/24A31A05IR/Code_Vault/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/24A31A05IR/Code_Vault/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2032-two-out-of-three](https://github.com/24A31A05IR/Code_Vault/tree/master/2032-two-out-of-three) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/24A31A05IR/Code_Vault/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/24A31A05IR/Code_Vault/tree/master/2085-count-common-words-with-one-occurrence) |
@@ -170,6 +172,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | ------- |
 | [0202-happy-number](https://github.com/24A31A05IR/Code_Vault/tree/master/0202-happy-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/24A31A05IR/Code_Vault/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/24A31A05IR/Code_Vault/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2562-find-the-array-concatenation-value](https://github.com/24A31A05IR/Code_Vault/tree/master/2562-find-the-array-concatenation-value) |
 ## Simulation
 |  |
