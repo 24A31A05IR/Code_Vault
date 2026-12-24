@@ -50,6 +50,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [0168-excel-sheet-column-title](https://github.com/24A31A05IR/Code_Vault/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/24A31A05IR/Code_Vault/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/24A31A05IR/Code_Vault/tree/master/0202-happy-number) |
+| [1716-calculate-money-in-leetcode-bank](https://github.com/24A31A05IR/Code_Vault/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [2409-count-days-spent-together](https://github.com/24A31A05IR/Code_Vault/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/24A31A05IR/Code_Vault/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/24A31A05IR/Code_Vault/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
