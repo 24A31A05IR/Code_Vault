@@ -53,6 +53,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [1716-calculate-money-in-leetcode-bank](https://github.com/24A31A05IR/Code_Vault/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [2409-count-days-spent-together](https://github.com/24A31A05IR/Code_Vault/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/24A31A05IR/Code_Vault/tree/master/3360-stone-removal-game) |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/24A31A05IR/Code_Vault/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/24A31A05IR/Code_Vault/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/24A31A05IR/Code_Vault/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
@@ -78,6 +79,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [2409-count-days-spent-together](https://github.com/24A31A05IR/Code_Vault/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/24A31A05IR/Code_Vault/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3248-snake-in-matrix](https://github.com/24A31A05IR/Code_Vault/tree/master/3248-snake-in-matrix) |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/24A31A05IR/Code_Vault/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/24A31A05IR/Code_Vault/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Array
 |  |
@@ -185,6 +187,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [2562-find-the-array-concatenation-value](https://github.com/24A31A05IR/Code_Vault/tree/master/2562-find-the-array-concatenation-value) |
 | [3248-snake-in-matrix](https://github.com/24A31A05IR/Code_Vault/tree/master/3248-snake-in-matrix) |
 | [3360-stone-removal-game](https://github.com/24A31A05IR/Code_Vault/tree/master/3360-stone-removal-game) |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/24A31A05IR/Code_Vault/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/24A31A05IR/Code_Vault/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Enumeration
 |  |
@@ -252,4 +255,12 @@ Keep solving. Learn from mistakes. Improve with every problem.
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/24A31A05IR/Code_Vault/tree/master/0014-longest-common-prefix) |
+## Combinatorics
+|  |
+| ------- |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/24A31A05IR/Code_Vault/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
+## Number Theory
+|  |
+| ------- |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/24A31A05IR/Code_Vault/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 <!---LeetCode Topics End-->
