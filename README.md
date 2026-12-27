@@ -56,6 +56,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/24A31A05IR/Code_Vault/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/24A31A05IR/Code_Vault/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/24A31A05IR/Code_Vault/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/24A31A05IR/Code_Vault/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -81,6 +82,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [3248-snake-in-matrix](https://github.com/24A31A05IR/Code_Vault/tree/master/3248-snake-in-matrix) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/24A31A05IR/Code_Vault/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/24A31A05IR/Code_Vault/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/24A31A05IR/Code_Vault/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -189,6 +191,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | [3360-stone-removal-game](https://github.com/24A31A05IR/Code_Vault/tree/master/3360-stone-removal-game) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/24A31A05IR/Code_Vault/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/24A31A05IR/Code_Vault/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/24A31A05IR/Code_Vault/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
