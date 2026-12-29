@@ -88,6 +88,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 | ------- |
 | [0001-two-sum](https://github.com/24A31A05IR/Code_Vault/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/24A31A05IR/Code_Vault/tree/master/0014-longest-common-prefix) |
+| [0041-first-missing-positive](https://github.com/24A31A05IR/Code_Vault/tree/master/0041-first-missing-positive) |
 | [0525-contiguous-array](https://github.com/24A31A05IR/Code_Vault/tree/master/0525-contiguous-array) |
 | [0605-can-place-flowers](https://github.com/24A31A05IR/Code_Vault/tree/master/0605-can-place-flowers) |
 | [0804-unique-morse-code-words](https://github.com/24A31A05IR/Code_Vault/tree/master/0804-unique-morse-code-words) |
@@ -142,6 +143,7 @@ Keep solving. Learn from mistakes. Improve with every problem.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/24A31A05IR/Code_Vault/tree/master/0001-two-sum) |
+| [0041-first-missing-positive](https://github.com/24A31A05IR/Code_Vault/tree/master/0041-first-missing-positive) |
 | [0202-happy-number](https://github.com/24A31A05IR/Code_Vault/tree/master/0202-happy-number) |
 | [0525-contiguous-array](https://github.com/24A31A05IR/Code_Vault/tree/master/0525-contiguous-array) |
 | [0804-unique-morse-code-words](https://github.com/24A31A05IR/Code_Vault/tree/master/0804-unique-morse-code-words) |
