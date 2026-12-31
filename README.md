@@ -268,4 +268,8 @@ Keep solving. Learn from mistakes. Improve with every problem.
 |  |
 | ------- |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/24A31A05IR/Code_Vault/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/24A31A05IR/Code_Vault/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
